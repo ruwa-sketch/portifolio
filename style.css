@@ -1,0 +1,135 @@
+body {
+    background-color: rgb(22, 22, 86);
+    
+}
+
+main {
+    background-color: aliceblue;
+    width: 300px;
+    margin-left: auto;
+    margin-right: auto;
+    height: 450px;
+    margin-top: 50px;
+    margin-bottom: auto;
+    border-radius: 1em;
+
+    padding-left: auto;
+    padding-right: auto;
+    text-align: center; /* align's all elements at the center */
+
+    
+}
+img {
+    width: 40%;
+    height: 25%;
+    /* 
+    padding-left: auto;
+    padding-right: auto;
+    
+
+    padding-bottom: auto;
+    padding-top: auto;
+    */
+    
+    border: 3px solid rgb(22, 22, 86) ;
+    border-radius: 200px;
+    margin-top: 20px;
+    
+    
+    margin-left: auto;
+    margin-right: auto; 
+    
+
+    /*
+    display: flex;
+    margin-left: auto;
+    margin-right: auto;
+    max-width: 100%;
+    */
+    
+}
+
+h1 {
+    text-align: center;
+     margin: 0 0 8px 0;
+}
+
+h3 {
+    background-color: rgb(117, 68, 163);
+    border-radius: 10px;
+    width: 75%;
+
+    margin-left: auto;
+    margin-right: auto;
+    
+    
+    
+
+    /*
+    padding-left: auto;
+    padding-right: auto;
+    */
+}
+
+p {
+    text-align: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-style: italic;
+}
+
+.fa-facebook-f {
+    background-color: rgb(24, 119, 242);
+    color: aliceblue ;
+    padding: 5% ;
+    border-radius: 50% ;
+
+    height: 20px;
+    
+    
+}
+
+.fa-instagram{
+    background-image: linear-gradient(to right, rgb(185, 130, 3) ,rgb(170, 10, 10) , rgb(170, 10, 10) , rgb(170, 10, 10));
+    padding: 5% ;
+    border-radius: 50% ;
+
+    height: 20px;
+    
+    color: aliceblue;
+
+
+
+    /*
+    display: inline-block; --makes it a flex container--
+    justify-content: center; -- center's the logo horizently --
+    align-items: center; -- center's the logo verticaly --
+    line-height: 20px; -- Eliminates invisible typographical spacing beneath --
+    */
+
+
+}
+
+.fa-linkedin-in{
+    background-color: blue;
+    color: aliceblue;
+    padding: 5% ;
+    border-radius: 50% ;
+
+    height: 20px;
+   
+    
+    
+    
+    
+}
+
+div {
+    /*
+  display: flex;
+  justify-content: center;          
+  gap: 50px;                        
+  */
+
+  margin-left: auto;
+  margin-right: auto;
+}
